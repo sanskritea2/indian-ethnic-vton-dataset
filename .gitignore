@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+dataset/*/*.jpg
+dataset/*/*.png
+!dataset/.gitkeep
+masks/*.png
+*.ipynb_checkpoints
+.streamlit/secrets.toml

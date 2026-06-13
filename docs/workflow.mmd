@@ -1,0 +1,17 @@
+sequenceDiagram
+    participant U as User
+    participant S as Scraper
+    participant Q as Quality
+    participant A as Annotator
+    participant Seg as Segmenter
+    participant P as Pose
+    participant C as CLIP
+    participant D as Dashboard
+    U->>S: configure source + category
+    S->>Q: raw images
+    Q->>A: filtered images
+    A->>Seg: labeled images
+    Seg->>P: masks
+    P->>C: pose keypoints
+    C->>D: embeddings
+    D-->>U: insights + similarity search
